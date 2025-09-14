@@ -6,7 +6,7 @@ The Host dashboard provides access to all the functions necessary to control you
 
 To change your password:
 
-- Head over to the [Host Login Page at https://kjpro.info/account/login](https://kjpro.info/account/login) and click on `Lost your password? Click Here](https://kjpro.info/account/login`
+- Head over to the [ Host Login Page at https://kjpro.info/account/login ](https://kjpro.info/account/login) and click on `Lost your password? Click Here`
 - Enter your account email and click `Request Password Reset`
 
 The KJPro system will send an email to your email address with a secure link to change your password.

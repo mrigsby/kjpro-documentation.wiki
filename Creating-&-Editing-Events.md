@@ -26,18 +26,34 @@ The Add/Edit Event form has multiple sections
 
 ### Schedule
 
-**Type:** KJPro currently supports Single Events (only happens once, such as fundraisers or special events) or Weekly recurring events.
+#### **Type:** 
 
-**Date:** _Used only for Single Events_. This is the date of the event.
+KJPro currently supports Single Events (only happens once, such as fundraisers or special events) or Weekly recurring events.
 
-**Run From / To:** Enter the starting date and ending date you want the weekly recurring event to be in the system for.
+#### **Date:** 
 
-**Day of Week:** Select the day of the week the event occurs on
+_Used only for Single Events_
 
-**Event Start Time:** The start time of the event
+This is the date of the event.
 
-**Event End Time:** The ending time of the event
+#### **Run From / To:** 
+
+Enter the starting date and ending date you want the weekly recurring event to be in the system for.
+
+#### **Day of Week:** 
+
+Select the day of the week the event occurs on
+
+#### **Event Start Time:** 
+
+The start time of the event
+
+#### **Event End Time:** 
+
+The ending time of the event
 
 > Note: It is suggested that you enter recurring events into the system for 6-12 months. The end date can always be extended at any time by editing the event!
+
+### Online Singer & Song Signup
 
 

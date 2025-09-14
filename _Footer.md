@@ -1,1 +1,1 @@
-<img src="https://assets.kjpro.info/profile-logo.png" style="width: 30px; height: auto;" > Documentation for [KJPro.info](https://www.kjpro.info) | Amplify Your Mic, Magnify Your Brand! | [443-363-0363](tel:14433630363) | [support@kjpro.info](mailto:support@kjpro.info)
+<img src="https://assets.kjpro.info/profile-logo.png" style="width: auto; height: 25px !important;" > Documentation for [KJPro.info](https://www.kjpro.info) | Amplify Your Mic, Magnify Your Brand! | [443-363-0363](tel:14433630363) | [support@kjpro.info](mailto:support@kjpro.info)

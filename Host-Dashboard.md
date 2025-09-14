@@ -11,4 +11,4 @@ To change your password:
 
 The KJPro system will send an email to your email address with a secure link to change your password.
 
-`Note: The secure password reset link is only good for single use and expires after 48 hours`
+> Note: The secure password reset link is only good for single use and expires after 48 hours
